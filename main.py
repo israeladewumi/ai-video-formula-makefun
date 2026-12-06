@@ -30,7 +30,7 @@ def validate(text: str) -> None:
     """Check the formula covers every lock the brief demands."""
     assert len(text) <= LIMIT, f"formula is {len(text)} chars, limit {LIMIT}"
     assert text.isascii(), "formula must be ASCII"
-    for needle in ("seed 4217", "Milo", "9:16", "24fps", "Scene 3", "Carry-over"):
+    for needle in ("seed 4217", "Milo", "9:16", "24fps", "Scene 3", "Carry-over", "-14 LUFS", "teal scarf"):
         assert needle in text, f"missing required element: {needle}"
 
 
