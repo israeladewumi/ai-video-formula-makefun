@@ -1,7 +1,7 @@
 """AI video formula entry: a rerunnable recipe for Milo's lantern.
 
 The formula is a list of labelled sections. Each section locks one
-thing that usually drifts between AI-generated scenes.
+thing that usually drifts, so a rerun starts from the same Milo.
 """
 
 from pathlib import Path
